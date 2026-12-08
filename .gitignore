@@ -1,0 +1,23 @@
+# Build
+bin/
+obj/
+publish/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+
+# Тестови и локални бази данни
+*.db
+*.db-journal
+*.sqlite
+
+# Tests
+TestResults/
+*.trx
+
+# OS
+Thumbs.db
+.DS_Store

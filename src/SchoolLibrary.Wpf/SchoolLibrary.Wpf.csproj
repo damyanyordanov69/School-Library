@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>SchoolLibrary.Wpf</RootNamespace>
+    <AssemblyName>SchoolLibrary</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SchoolLibrary.Core\SchoolLibrary.Core.csproj" />
+    <ProjectReference Include="..\SchoolLibrary.Data\SchoolLibrary.Data.csproj" />
+  </ItemGroup>
+
+</Project>
